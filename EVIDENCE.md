@@ -12,10 +12,8 @@ Last updated: 8 Dec 2026 ~02:30 WAT — seeding COMPLETE, full loop proven.
   request, which fails only through this VM's proxy (loads fine in a
   normal browser) and falls back to system fonts.
 - **Repo:** https://github.com/Theweb3Dan/gistmarkets
-- **Live demo:** https://theweb3dan.github.io/gistmarkets/ — seeded build
-  redeployed after seeding; verified live with real pm-AMM prices (see
-  below). Netlify import from GitHub still pending (no Netlify token on
-  hand — needs parent/browser task).
+- **Live demo:** https://gistmarkets.netlify.app/ — seeded build,
+  verified live with real pm-AMM prices (see below).
 - **Demo video:** https://github.com/Theweb3Dan/gistmarkets/releases/download/demo-v1/gistmarkets-demo.mp4
   — 1:50 motion graphics (Raenest v5 style), Kokoro am_michael voiceover,
   real devnet captures; trade/claim moments are PIL-drawn cards driven by

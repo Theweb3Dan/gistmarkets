@@ -4,7 +4,7 @@ import SolanaWalletProvider from "../components/WalletProvider";
 import Header from "../components/Header";
 
 export const metadata = {
-  metadataBase: new URL("https://theweb3dan.github.io/gistmarkets"),
+  metadataBase: new URL("https://gistmarkets.netlify.app"),
   title: "GistMarkets — Trade the gist.",
   description:
     "Prediction markets for the football, music and stories Nigerians actually argue about — starting with Premier League Matchweek 15. Built on Solana devnet with the PREDICT pm-AMM. Test USDC only — no real money.",
