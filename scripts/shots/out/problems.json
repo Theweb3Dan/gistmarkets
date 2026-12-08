@@ -1,0 +1,32 @@
+[
+  {
+    "shot": "home-desktop",
+    "errors": [
+      "reqfail: https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap SEC_ERROR_UNKNOWN_ISSUER"
+    ]
+  },
+  {
+    "shot": "home-mobile",
+    "errors": [
+      "reqfail: https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap SEC_ERROR_UNKNOWN_ISSUER"
+    ]
+  },
+  {
+    "shot": "detail-desktop",
+    "errors": [
+      "reqfail: https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap SEC_ERROR_UNKNOWN_ISSUER"
+    ]
+  },
+  {
+    "shot": "detail-mobile",
+    "errors": [
+      "reqfail: https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap SEC_ERROR_UNKNOWN_ISSUER"
+    ]
+  },
+  {
+    "shot": "create-mobile",
+    "errors": [
+      "reqfail: https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap SEC_ERROR_UNKNOWN_ISSUER"
+    ]
+  }
+]

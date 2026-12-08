@@ -1,0 +1,22 @@
+bigint: Failed to load bindings, pure JS will be used (try npm run rebuild?)
+builder wallet: 3aptqgqP3X6T4iWKdt25RywEevPwp4PCBYKLDeiaANoy
+SOL balance: 0
+airdrop failed (rate-limited?), continuing: 410 Gone:  {"jsonrpc":"2.0","error":{"code": 410, "message":"The RPC faucet is closed on this cluster. Request test SOL 
+faucet: {"ok":true,"signature":"5vjDfH7LifaoYgPbFKbBs4PsmCm6M8FZnrWVpvKQSxC2cMtrHf9KVGMbAAtYXVE4cQPXGtfetUh7NE38qY3EVJLn","amount":1000,"sol":0,"solSkipped":"reserve"}
+creating man-city-chelsea (419257s)…
+SEED FAILED: SendTransactionError: Simulation failed. 
+Message: Transaction simulation failed: This account may not be used to pay transaction fees. 
+Logs: 
+[]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+    at Connection.sendEncodedTransaction (/home/hatch/workspace/gistmarkets/node_modules/@solana/web3.js/lib/index.cjs.js:8405:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async Connection.sendRawTransaction (/home/hatch/workspace/gistmarkets/node_modules/@solana/web3.js/lib/index.cjs.js:8370:20)
+    at async sendAndConfirmRawTransaction (/home/hatch/workspace/gistmarkets/node_modules/@anchor-lang/core/dist/cjs/provider.js:276:31)
+    at async AnchorProvider.sendAndConfirm (/home/hatch/workspace/gistmarkets/node_modules/@anchor-lang/core/dist/cjs/provider.js:100:20)
+    at async Object.createMarket (/home/hatch/workspace/gistmarkets/node_modules/@pm-amm/sdk/dist/index.cjs:6570:25)
+    at async main (/home/hatch/workspace/gistmarkets/scripts/seed.cjs:135:48) {
+  signature: '',
+  transactionMessage: 'Transaction simulation failed: This account may not be used to pay transaction fees',
+  transactionLogs: []
+}
