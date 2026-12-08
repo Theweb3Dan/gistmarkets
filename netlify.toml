@@ -2,8 +2,9 @@
   command = "npm run build"
   publish = "out"
 
-[[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
-  conditions = { Role = ["visitor"] }
+[build.environment]
+  NETLIFY_NEXT_PLUGIN_SKIP = "true"
+
+
+
+
