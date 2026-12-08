@@ -1,0 +1,165 @@
+{
+ "total": 109.5,
+ "beats": [
+  {
+   "name": "01-hook",
+   "seg_start": 0.0,
+   "seg_dur": 14.5,
+   "narr_dur": 12.5,
+   "narr_start": 0.5,
+   "captions": [
+    {
+     "start": 0.5,
+     "end": 3.99,
+     "text": "Nigerian football fans argue every weekend."
+    },
+    {
+     "start": 3.99,
+     "end": 7.156,
+     "text": "There was no market for their argument."
+    },
+    {
+     "start": 7.156,
+     "end": 11.701,
+     "text": "Polymarket blocks Nigeria. Luno only does crypto prices."
+    },
+    {
+     "start": 11.701,
+     "end": 13.0,
+     "text": "So we built one."
+    }
+   ]
+  },
+  {
+   "name": "02-proof",
+   "seg_start": 14.5,
+   "seg_dur": 36.0,
+   "narr_dur": 30.85,
+   "narr_start": 0.5,
+   "captions": [
+    {
+     "start": 0.5,
+     "end": 3.047,
+     "text": "This is GistMarkets. Trade the gist."
+    },
+    {
+     "start": 3.047,
+     "end": 6.939,
+     "text": "Three real matches are live on Solana devnet right now."
+    },
+    {
+     "start": 6.939,
+     "end": 13.519,
+     "text": "Man City versus Chelsea. Arsenal versus Bournemouth. Manchester United versus Crystal Palace."
+    },
+    {
+     "start": 13.519,
+     "end": 18.26,
+     "text": "Connect your wallet, claim one thousand test USDC, and pick a side."
+    },
+    {
+     "start": 18.26,
+     "end": 27.458,
+     "text": "Ten test USDC on YES for Man City, and watch: the price moves from fifty percent to sixty-one point one, and the position appears."
+    },
+    {
+     "start": 27.458,
+     "end": 31.35,
+     "text": "That is the pm-AMM, pricing every trade live, on-chain."
+    }
+   ]
+  },
+  {
+   "name": "03-create",
+   "seg_start": 50.5,
+   "seg_dur": 20.0,
+   "narr_dur": 17.275,
+   "narr_start": 0.5,
+   "captions": [
+    {
+     "start": 0.5,
+     "end": 2.88,
+     "text": "And anyone can launch a market."
+    },
+    {
+     "start": 2.88,
+     "end": 6.565,
+     "text": "One question, one end time, one source of truth."
+    },
+    {
+     "start": 6.565,
+     "end": 13.859,
+     "text": "A deposit bootstraps the liquidity, one transaction, and it is live, priced by the same pm-AMM."
+    },
+    {
+     "start": 13.859,
+     "end": 17.775,
+     "text": "Sixty seconds. No order book. No permission needed."
+    }
+   ]
+  },
+  {
+   "name": "04-loop",
+   "seg_start": 70.5,
+   "seg_dur": 25.0,
+   "narr_dur": 21.325,
+   "narr_start": 0.5,
+   "captions": [
+    {
+     "start": 0.5,
+     "end": 3.591,
+     "text": "Here is the full loop, on a test market."
+    },
+    {
+     "start": 3.591,
+     "end": 9.385,
+     "text": "Created. Traded: ten test USDC bought seventeen point six three YES shares."
+    },
+    {
+     "start": 9.385,
+     "end": 11.626,
+     "text": "Resolved YES when it expired."
+    },
+    {
+     "start": 11.626,
+     "end": 16.571,
+     "text": "Claimed: seventeen point six three test USDC back in the wallet."
+    },
+    {
+     "start": 16.571,
+     "end": 21.825,
+     "text": "Create, trade, resolve, claim. All on devnet, all linked on Solscan."
+    }
+   ]
+  },
+  {
+   "name": "05-close",
+   "seg_start": 95.5,
+   "seg_dur": 14.0,
+   "narr_dur": 11.675,
+   "narr_start": 0.5,
+   "captions": [
+    {
+     "start": 0.5,
+     "end": 4.498,
+     "text": "Football first. Short horizon. Community launched."
+    },
+    {
+     "start": 4.498,
+     "end": 7.777,
+     "text": "On Solana, with the pm-AMM as the engine."
+    },
+    {
+     "start": 7.777,
+     "end": 9.936,
+     "text": "Devnet only, no real money."
+    },
+    {
+     "start": 9.936,
+     "end": 12.175,
+     "text": "GistMarkets. Trade the gist."
+    }
+   ]
+  }
+ ]
+}

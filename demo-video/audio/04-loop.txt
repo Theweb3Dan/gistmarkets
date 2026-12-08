@@ -1,0 +1,1 @@
+Here is the full loop, on a test market. Created. Traded: ten test USDC bought seventeen point six three YES shares. Resolved YES when it expired. Claimed: seventeen point six three test USDC back in the wallet. Create, trade, resolve, claim. All on devnet, all linked on Solscan.

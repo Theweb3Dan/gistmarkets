@@ -1,0 +1,5 @@
+file 'seg/01-hook.mp4'
+file 'seg/02-proof.mp4'
+file 'seg/03-create.mp4'
+file 'seg/04-loop.mp4'
+file 'seg/05-close.mp4'

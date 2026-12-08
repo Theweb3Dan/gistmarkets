@@ -7,7 +7,7 @@ argue about — starting with Premier League Matchweek 15.**
 
 Built for the Solana **Perps & Prediction Markets** hackathon (Dec 2026).
 Live demo: https://theweb3dan.github.io/gistmarkets/
-Demo video: _link added after the motion-graphics build — see DEMO.md._
+Demo video: https://github.com/Theweb3Dan/gistmarkets/releases/download/demo-v1/gistmarkets-demo.mp4 (1:50, motion graphics, Kokoro am_michael voiceover — real devnet captures, full create → trade → resolve → claim loop)
 
 ---
 

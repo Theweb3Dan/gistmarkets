@@ -1,0 +1,1 @@
+And anyone can launch a market. One question, one end time, one source of truth. A deposit bootstraps the liquidity, one transaction, and it is live, priced by the same pm-AMM. Sixty seconds. No order book. No permission needed.

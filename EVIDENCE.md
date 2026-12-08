@@ -16,6 +16,11 @@ Last updated: 8 Dec 2026 ~02:30 WAT — seeding COMPLETE, full loop proven.
   redeployed after seeding; verified live with real pm-AMM prices (see
   below). Netlify import from GitHub still pending (no Netlify token on
   hand — needs parent/browser task).
+- **Demo video:** https://github.com/Theweb3Dan/gistmarkets/releases/download/demo-v1/gistmarkets-demo.mp4
+  — 1:50 motion graphics (Raenest v5 style), Kokoro am_michael voiceover,
+  real devnet captures; trade/claim moments are PIL-drawn cards driven by
+  the real seed numbers. Verified frame by frame; source in
+  `demo-video/` (`render.py`, `timeline.json`, `audio.py`, `captions.srt`).
 - **Builder wallet (devnet):** `3aptqgqP3X6T4iWKdt25RywEevPwp4PCBYKLDeiaANoy`
 - **Builder test USDC:** 1,000 mUSDC claimed from the pm-AMM faucet
   (tx `5vjDfH7LifaoYgPbFKbBs4PsmCm6M8FZnrWVpvKQSxC2cMtrHf9KVGMbAAtYXVE4cQPXGtfetUh7NE38qY3EVJLn`).
@@ -29,6 +34,16 @@ Last updated: 8 Dec 2026 ~02:30 WAT — seeding COMPLETE, full loop proven.
 - **Seeded:** all 3 Matchweek 15 markets live on devnet; TEST market
   created, traded, resolved YES and claimed — full loop complete
   8 Dec ~02:30 WAT.
+- **Design verification (post-seeding, 8 Dec ~02:40 WAT):** home +
+  market detail + create + TEST detail re-checked at 1440px and 390px
+  in Firefox (Playwright) against the seeded build — clean, no console
+  errors, no dead links (Premier League source, GitHub, live pages all
+  200; Solscan tx page verified live), no overflow. One real bug found
+  and fixed: liquidity displayed pool value in micro-USDC as dollars
+  ($99.8M) — `fetchMarketState` now divides by 1e6, showing the true
+  ~$99.86 per market. The only failed request in the VM is the Google
+  Fonts load (proxy MITM cert), which loads fine in a normal browser
+  and falls back to system fonts.
 
 ### How seeding actually landed (notes for reproducibility)
 - The stock seed script (`scripts/seed.cjs`) failed twice in this VM for
