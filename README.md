@@ -80,14 +80,15 @@ mint are below; the SDK is `@pm-amm/sdk` (MIT).
 
 ## What works today
 
-- Home: live YES/NO prices from devnet, kick-off countdowns, liquidity,
-  resolution source on every card.
+- Home: YES/NO prices read live from devnet pm-AMM reserves, kick-off
+  countdowns, liquidity, resolution source on every card.
 - Market page: buy YES/NO with test USDC, sell, live price impact, your
-  position, claim after resolution — all real pm-AMM transactions.
+  position, claim after resolution — all wired to real pm-AMM transactions.
 - Create a market: question, duration, opening price, bootstrap deposit —
-  live on devnet in one transaction.
-- TEST market: full loop verified on-chain (create → trade → resolve →
-  claim). See EVIDENCE.md for transaction hashes.
+  creates on devnet in one transaction.
+- TEST market: scripted and ready — runs the full loop (create → trade →
+  resolve → claim) the moment the builder wallet has devnet SOL. See
+  EVIDENCE.md for status and, once run, transaction hashes.
 
 Roadmap only (not shipped): Commitment Vault crowd-launch, Afrobeats and
 Nollywood categories, creator markets, mainnet when ready. Vaults are the
