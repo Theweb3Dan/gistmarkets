@@ -38,3 +38,9 @@ scripts/.builder-keypair.json
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# seed run logs (evidence lives in seed-results.json + EVIDENCE.md)
+scripts/seed.log
+scripts/seed2.log
+scripts/seed-resilient.log
+scripts/seed-resilient2.log

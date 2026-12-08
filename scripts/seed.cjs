@@ -51,7 +51,7 @@ const SEEDED = [
 const TEST_MARKET = {
   slug: "demo-test-market",
   name: "TEST - Will this demo market resolve YES?",
-  durationSecs: 300,
+  durationSecs: 600, // pm-AMM rejects <~600s with InvalidDuration (6012); 300s failed on-chain 8 Dec
   depositUsdc: 25,
 };
 

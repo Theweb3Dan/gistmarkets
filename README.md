@@ -6,8 +6,8 @@
 argue about — starting with Premier League Matchweek 15.**
 
 Built for the Solana **Perps & Prediction Markets** hackathon (Dec 2026).
-Live demo: _link added once deployed — see EVIDENCE.md for status._
-Demo video: _link added after the live build is verified._
+Live demo: https://theweb3dan.github.io/gistmarkets/
+Demo video: _link added after the motion-graphics build — see DEMO.md._
 
 ---
 
@@ -86,9 +86,9 @@ mint are below; the SDK is `@pm-amm/sdk` (MIT).
   position, claim after resolution — all wired to real pm-AMM transactions.
 - Create a market: question, duration, opening price, bootstrap deposit —
   creates on devnet in one transaction.
-- TEST market: scripted and ready — runs the full loop (create → trade →
-  resolve → claim) the moment the builder wallet has devnet SOL. See
-  EVIDENCE.md for status and, once run, transaction hashes.
+- TEST market: ran the full loop on devnet 8 Dec 2026 — created, bought
+  10 YES (price 50.00% → 61.11%), resolved YES, claimed 17.629475 test
+  USDC. Every step linked in EVIDENCE.md.
 
 Roadmap only (not shipped): Commitment Vault crowd-launch, Afrobeats and
 Nollywood categories, creator markets, mainnet when ready. Vaults are the
@@ -101,18 +101,18 @@ linked to Solscan. Devnet test USDC has no real value.
 
 | Metric | Number |
 | --- | --- |
-| Seeded markets live | _see EVIDENCE.md_ |
-| Trades (devnet) | _see EVIDENCE.md_ |
-| Unique wallets traded | _see EVIDENCE.md_ |
-| Test-USDC volume | _see EVIDENCE.md_ |
-| Fees generated on pm-AMM | _see EVIDENCE.md_ |
+| Seeded markets live | 4 (3 football + 1 TEST, resolved) |
+| Trades (devnet) | 1 swap |
+| Unique wallets traded | 1 (builder — devnet demo, seeded hours ago) |
+| Test-USDC swap volume | 9.90 |
+| Test-USDC liquidity deposited | 325 |
+| Winnings claimed | 17.629475 test USDC |
+| Fees generated on pm-AMM | 0.10 test USDC (1% swap fee → DAO) |
 
-Status, 8 Dec 2026 ~01:45 WAT: the app is built and the builder wallet
-holds 1,000 test USDC from the pm-AMM faucet, but seeding is blocked —
-the wallet has 0 devnet SOL (the public RPC faucet closed Dec 1, the
-pm-AMM faucet's SOL reserve is empty). One claim at faucet.solana.com
-(1 SOL, no login) unblocks it; see EVIDENCE.md. This section is updated
-with real numbers the moment seeding lands. We will not invent traction.
+Status, 8 Dec 2026 ~02:30 WAT: seeded and proven end to end — 3
+Matchweek 15 markets live on devnet at 50.00% YES, TEST market created,
+traded (50.00% → 61.11%), resolved YES and claimed. Full evidence,
+PDAs and Solscan links in EVIDENCE.md. We will not invent traction.
 
 ## Architecture
 
@@ -139,7 +139,9 @@ npm run build      # static export to out/
 Seed the markets (needs devnet SOL in the builder wallet):
 
 ```bash
-node scripts/seed.cjs   # creates markets, trades + resolves the TEST market
+node scripts/seed-resilient.cjs  # creates markets, trades + resolves the TEST market
+# scripts/seed.cjs is the same flow; the resilient version polls HTTPS for
+# confirmations instead of websockets (needed behind a proxy that breaks wss).
 ```
 
 ## Standalone potential

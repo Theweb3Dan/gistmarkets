@@ -1,0 +1,53 @@
+{
+  "builder": "3aptqgqP3X6T4iWKdt25RywEevPwp4PCBYKLDeiaANoy",
+  "markets": {
+    "man-city-chelsea": {
+      "marketId": 279884452775397,
+      "pda": "EZFaaqihLcXZEzPiewNz3aLzJ6i5jGC2bfiufmEs52Zc",
+      "createSig": "UEJxmuXkG3epEjcqnZ5UAi22dMHjyAXTe7gDB7sFSY7wgQr235dma9ZaTFgHsYyXR2VYncX2maMWBmMZitkqUJM",
+      "name": "Will Man City beat Chelsea?",
+      "endsAt": "2026-12-12T21:00:00Z"
+    },
+    "arsenal-bournemouth": {
+      "marketId": 79466005724973,
+      "pda": "3XLCWEzeyd42ED3SfCmZesh5vWH3nXpGFUAsim8EQ6WM",
+      "createSig": "4DciXdJz4EmQ6X2jMPLWPK1pRU1ewAQ43uETLN5Rwmxt287DoJ2aiq97D5Ens7aNCvDdvrCsK8EbBnWvCuM8piit",
+      "name": "Will Arsenal beat Bournemouth?",
+      "endsAt": "2026-12-13T17:00:00Z"
+    },
+    "man-utd-crystal-palace": {
+      "marketId": 264407169433858,
+      "pda": "2WbqekyyropjxPrS62uZGydPsGHAvchT4VKDmC6NsZGH",
+      "createSig": "2ur4YoYPChHvakPARDCCh8XN39jwcshsrp6mttyHS4X8yoZHXSt8t31MLPZaCfiZ1up3TPPXVGbQU8BHv4CCnGqo",
+      "name": "Will Man Utd beat Crystal Palace?",
+      "endsAt": "2026-12-13T22:00:00Z"
+    },
+    "demo-test-market": {
+      "marketId": 161304849614807,
+      "pda": "D7xzsRXYXTFsLPosnMBCptYq768g4sVVWtqGPinqwHW6",
+      "createSig": "5YFKp41DWbD8ZCWvBv2GoW1BXkykiqVwRyD5gshkaqV2qBT5oMeNrZv5uekMLTocSEzTWPmpCf9oL1sdXpp22Xx8",
+      "name": "TEST - Will this demo market resolve YES?",
+      "tradeSig": "664AdcX4niZ1CQn4cWnzKfCDUnqhQE5NQytcosCXcrMcEk2DZoEsniCVjb2T9UMcXQVMRkJjTt71BMPCjPFigzYU",
+      "tradeSharesOut": 17.699040679176683,
+      "priceBefore": 0.5000000010008447,
+      "priceAfter": 0.6111309963320283,
+      "resolveSig": "35GbktvkXBpV8duaFEa1ZKfg6F9817eAWJFUphbH1GnnFDr5P4X74swTKQo7bPNXek2jYx72JyvQ7Pb3nZ3haCzb",
+      "claimSig": "43dXux9D6xhQgTEW7tBovnsYumK3yX24vRMGWGZsEFyrXZa1XG2zQCiCezik6CJfPnUZWc9KouzK8WoeEAWPNpgL",
+      "resolved": true
+    }
+  },
+  "test": {
+    "marketId": 161304849614807,
+    "pda": "D7xzsRXYXTFsLPosnMBCptYq768g4sVVWtqGPinqwHW6",
+    "createSig": "5YFKp41DWbD8ZCWvBv2GoW1BXkykiqVwRyD5gshkaqV2qBT5oMeNrZv5uekMLTocSEzTWPmpCf9oL1sdXpp22Xx8",
+    "name": "TEST - Will this demo market resolve YES?",
+    "tradeSig": "664AdcX4niZ1CQn4cWnzKfCDUnqhQE5NQytcosCXcrMcEk2DZoEsniCVjb2T9UMcXQVMRkJjTt71BMPCjPFigzYU",
+    "tradeSharesOut": 17.699040679176683,
+    "priceBefore": 0.5000000010008447,
+    "priceAfter": 0.6111309963320283,
+    "resolveSig": "35GbktvkXBpV8duaFEa1ZKfg6F9817eAWJFUphbH1GnnFDr5P4X74swTKQo7bPNXek2jYx72JyvQ7Pb3nZ3haCzb",
+    "claimSig": "43dXux9D6xhQgTEW7tBovnsYumK3yX24vRMGWGZsEFyrXZa1XG2zQCiCezik6CJfPnUZWc9KouzK8WoeEAWPNpgL",
+    "resolved": true
+  },
+  "createdAt": "2026-12-08T01:19:22.017Z"
+}
